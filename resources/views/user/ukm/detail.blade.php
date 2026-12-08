@@ -178,10 +178,6 @@
                                     <span class="text-xs text-gray-500 flex items-center">
                                         <i class="fas fa-clock mr-1"></i> {{ $feed->created_at->diffForHumans() }}
                                     </span>
-                                    <a href="#" class="text-orange-600 hover:text-orange-700 text-sm font-medium flex items-center">
-                                        Baca Selengkapnya
-                                        <i class="fas fa-arrow-right ml-1 text-xs"></i>
-                                    </a>
                                 </div>
                             </div>
                         </div>

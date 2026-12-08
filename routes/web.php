@@ -60,7 +60,6 @@ Route::get('/home', [HomeController::class, 'home'])->name('home');
             Route::put('/profile/update', [UserController::class, 'updateProfile'])->name('profile.update');
 
         });
-
         // ==================== ADMIN ROUTES ====================
         Route::middleware(['role:admin'])->prefix('admin')->name('admin.')->group(function () {
             // Dashboard
@@ -108,8 +107,6 @@ Route::post('/registrations/bulk-action', [AdminRegistrationController::class, '
             Route::put('/feeds/{id}', [AdminFeedController::class, 'update'])->name('feeds.update');
             Route::delete('/feeds/{id}', [AdminFeedController::class, 'destroy'])->name('feeds.destroy');
         });
-   
-
         // ==================== STAFF ROUTES ====================
         Route::middleware(['role:staff'])->prefix('staff')->name('staff.')->group(function () {
             // Dashboard
